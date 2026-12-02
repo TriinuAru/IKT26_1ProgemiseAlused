@@ -36,6 +36,10 @@
                 }
                 Console.WriteLine();
             }
+            double C = 2 * Math.PI * radius;
+            double S = Math.PI * radius * radius;
+            Console.WriteLine("Ringjoone pikkus: 2 * PI * {0} = {1}", radius, C);
+            Console.WriteLine("Ringi pindala: PI * {0} * {0} = {1}", radius, S);
         }
     }
 }
