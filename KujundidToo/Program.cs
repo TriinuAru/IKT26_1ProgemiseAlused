@@ -19,36 +19,45 @@
             {
                 Ruut();
             }
+            else if (input == 4)
+            {
+                Trapets();
+            }
+            else
+            {
+                Console.WriteLine("ERROR");
+            }
         }
         static void Pyramiid()
         {
-            int i, k;
-            int h = Convert.ToInt16(Console.ReadLine());
+            Console.WriteLine("Sisesta kõrgus:");
+            float h = float.Parse(Console.ReadLine());
 
-            for (i = 0; i <= h; i++)
+            for (int i = 0; i <= h; i++)
             {
-                for (k = 1; k <= h - i; k++)
+                for (int k = 1; k <= h - i; k++)
                 {
                     Console.Write(" ");
                 }
-                for (k = 1; k <= 2 * i - 1; k++)
+                for (int j = 1; j <= 2 * i - 1; j++)
                 {
                     Console.Write("*");
                 }
                 Console.Write("\n");
             }
-            int a = 2 * h - 1;
-            int b, c;
-            Console.WriteLine("P = a + b + c");
+            float a = 2 * h - 1;
 
-            Console.WriteLine("S = a*a + 2ah");
+            float P = a + h + h;
+            Console.WriteLine("\nP = " + a + " + " + h + " + " + h + " = " + P);
+            float S = a * a + 2 * a * h;
+            Console.WriteLine("S = " + a + " * " + a + " + " + "2 * " + a + " * " + h + " = " + S);
         }
         static void Ristkylik()
         {
             Console.WriteLine("Sisesta kõrgus:");
-            int b = int.Parse(Console.ReadLine());
+            float b = float.Parse(Console.ReadLine());
             Console.WriteLine("\nSisesta laius:");
-            int a = int.Parse(Console.ReadLine());
+            float a = float.Parse(Console.ReadLine());
             Console.WriteLine();
 
             for (int i = 0; i < b; i++)
@@ -59,15 +68,15 @@
                 }
                 Console.WriteLine();
             }
-            int S = a * b;
+            float S = a * b;
             Console.WriteLine("\nS = " + a + " * " + b + " = " + S);
-            int P = 2 * (a + b);
+            float P = 2 * (a + b);
             Console.WriteLine("P = 2 * " + "(" + a + " + " + b + ") = " + P);
         }
         static void Ruut()
         {
             Console.WriteLine("Sisesta külje pikkus:");
-            int a = int.Parse(Console.ReadLine());
+            float a = float.Parse(Console.ReadLine());
             Console.WriteLine();
 
             for (int i = 0; i < a; i++)
@@ -78,10 +87,28 @@
                 }
                 Console.WriteLine();
             }
-            int S = a * a;
+            float S = a * a;
             Console.WriteLine("\nS = " + a + " * " + a + " = " + S);
-            int P = 4 * a;
+            float P = 4 * a;
             Console.WriteLine("P = 4  * " + a + " = " + P);
+        }
+        static void Trapets()
+        {
+            Console.WriteLine("Sisesta alus a:");
+            float a = float.Parse(Console.ReadLine());
+            Console.WriteLine("\nSisesta alus b:");
+            float b = float.Parse(Console.ReadLine());
+            Console.WriteLine("\nSisesta külg c:");
+            float c = float.Parse(Console.ReadLine());
+            Console.WriteLine("\nSisesta külg d:");
+            float d = float.Parse(Console.ReadLine());
+            Console.WriteLine("\nSisesta kõrgus:");
+            float h = float.Parse(Console.ReadLine());
+
+            float S = (a + b) * h / 2;
+            Console.WriteLine("\nS = (" + a + " + " + b +") * " + h + " / " + " 2 " + " = " + S);
+            float P = a + b + c + d;
+            Console.WriteLine("P = " + a +" + " + b + " + " + c + " + " + d + " = " + P);
         }
     }
 }
