@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Millist kujudit soovid? Sisesta number:");
+            Console.WriteLine("Sisesta soovitud kujundi number:");
             Console.WriteLine("1. Püramiid\n2. Ristkülik\n3. Ruut\n4. Trapets\n");
             int input = int.Parse(Console.ReadLine());
 
