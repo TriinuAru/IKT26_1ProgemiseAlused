@@ -44,7 +44,7 @@
                 {
                     Console.Write("*");
                 }
-                Console.Write("\n");
+                Console.WriteLine();
             }
             float a = 2 * h - 1;
 
